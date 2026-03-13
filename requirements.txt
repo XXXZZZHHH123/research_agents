@@ -1,0 +1,6 @@
+langgraph
+langchain
+langchain-openai
+python-dotenv
+tavily-python
+typing_extensions
